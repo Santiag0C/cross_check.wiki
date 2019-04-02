@@ -1,0 +1,1 @@
+Correctly set up. Run "Rake" from terminal and it will run Simplecov and all tests.
